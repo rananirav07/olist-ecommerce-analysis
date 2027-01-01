@@ -2,7 +2,7 @@
 
 I built this report to look at sales and delivery together. A state can generate a large share of sales while customers there still experience long delivery times. I wanted to see where those patterns overlap and how customers rate orders that arrive late.
 
-[Power BI report](Olist.pbix) · [DAX formulas](docs/model.md) · [PostgreSQL checks](sql/checks.sql) · [Database setup](docs/setup.md)
+[Power BI report](olist.pbix) · [DAX formulas](docs/model.md) · [PostgreSQL checks](sql/checks.sql) · [Database setup](docs/setup.md)
 
 ![Executive overview](screenshots/01-overview.png)
 
