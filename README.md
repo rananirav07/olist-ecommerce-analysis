@@ -24,6 +24,13 @@ I built this report to look at sales and delivery together. A state can generate
 ![Delivery and reviews](screenshots/04-delivery.png)
 ![Sellers and regions](screenshots/05-sellers.png)
 
+
+## Data Model
+
+![Data Model](screenshots/data-model.png)
+
+The report uses a sales fact table connected to a dedicated date dimension through the purchase date. A one-to-many relationship enables time-based filtering and analysis across all five dashboard pages.
+
 ## A closer look at delivery
 
 On the delivery page I start with the review mix for on-time and late orders. I then check the number of reviewed orders behind each percentage and compare ratings by delivery duration. A long delivery can still arrive on time if the estimated date was far enough out. These charts address two different questions about the same order.
